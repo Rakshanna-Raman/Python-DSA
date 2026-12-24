@@ -1,0 +1,11 @@
+class Solution:
+    def smallestEvenMultiple(self, n):
+        if n % 2 == 0:
+            return n
+        else:
+            return 2 * n
+
+s = Solution()
+n = int(input("Enter n: "))
+ans = s.smallestEvenMultiple(n)
+print(ans)
