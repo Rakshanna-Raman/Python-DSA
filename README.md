@@ -8,4 +8,6 @@
 
 **Day 4:** Classes, functions, if-else, modulus operator.
 
-**Day 5:** While loop, if-else conditions, modulus operator, floor division, counter variable.
+**Day 5:** While loop, if-else conditions, counter variable.
+
+**Day 6:** Branch Order , Conditions , append()
