@@ -13,3 +13,6 @@ class Solution(object):
                 a.append(str(i))
 
         return a
+s = Solution()
+n = int(input("Enter n: "))
+print(s.fizzBuzz(n))
